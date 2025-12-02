@@ -1,0 +1,13 @@
+{
+  "current_data": {
+    "bed_temp": 24.81925919805063,
+    "filament_status": "ok",
+    "nozzle_temp": 25.135210185202457,
+    "print_progress": 0.0,
+    "printer_status": "idle",
+    "timestamp": "2025-12-02T12:06:53.161902"
+  },
+  "active_alerts": [],
+  "last_updated": "2025-12-02T12:06:53.178042",
+  "system_status": "normal"
+}

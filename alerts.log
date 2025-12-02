@@ -1,0 +1,319 @@
+2025-11-09 12:44:12,379 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 226.5°C
+2025-11-09 12:44:17,493 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 233.3°C
+2025-11-09 12:44:22,607 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 235.6°C
+2025-11-09 12:44:27,688 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 232.6°C
+2025-11-09 12:44:32,801 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 239.5°C
+2025-11-09 12:44:37,883 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 237.9°C
+2025-11-09 12:44:44,014 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:44:44,014 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:44:49,162 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:44:49,163 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:44:54,243 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:44:54,244 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:44:59,408 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:44:59,408 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:45:04,488 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:45:04,488 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:45:09,645 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:45:09,645 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:45:14,793 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:45:14,794 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:45:19,873 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:45:19,873 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:45:24,955 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:45:24,956 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:45:30,103 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:45:30,104 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:45:35,184 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:45:35,185 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:47:18,684 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 23.3°C
+2025-11-09 12:47:34,956 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 23.4°C
+2025-11-09 12:49:08,601 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 225.0°C
+2025-11-09 12:49:13,746 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 229.0°C
+2025-11-09 12:49:18,896 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 232.3°C
+2025-11-09 12:49:23,974 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 235.5°C
+2025-11-09 12:49:29,123 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 235.0°C
+2025-11-09 12:49:34,270 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 238.7°C
+2025-11-09 12:49:39,418 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 238.6°C
+2025-11-09 12:49:44,483 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:49:44,483 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:49:49,566 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:49:49,566 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:49:54,713 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:49:54,713 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:49:59,879 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:49:59,879 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:50:05,007 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:50:05,007 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:50:10,076 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:50:10,076 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:50:15,247 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:50:15,247 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:50:20,395 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:50:20,395 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:50:25,478 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:50:25,478 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:50:30,626 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:50:30,626 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:50:35,773 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:50:35,774 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:52:34,666 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 24.0°C
+2025-11-09 12:54:03,081 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 224.7°C
+2025-11-09 12:54:08,229 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 227.3°C
+2025-11-09 12:54:14,433 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 228.0°C
+2025-11-09 12:54:19,547 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 229.7°C
+2025-11-09 12:54:24,663 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 237.1°C
+2025-11-09 12:54:29,808 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 238.8°C
+2025-11-09 12:54:34,882 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 237.4°C
+2025-11-09 12:54:40,011 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 242.2°C
+2025-11-09 12:54:45,151 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:54:45,152 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:54:50,299 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:54:50,299 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:54:55,464 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:54:55,464 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:55:00,612 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:55:00,612 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:55:05,731 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:55:05,731 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:55:10,878 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:55:10,878 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:55:16,027 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:55:16,027 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:55:21,174 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:55:21,175 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:55:26,322 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:55:26,323 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:55:31,470 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:55:31,470 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:55:37,651 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:55:37,651 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:57:26,835 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 23.6°C
+2025-11-09 12:59:06,009 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 225.6°C
+2025-11-09 12:59:11,157 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 229.5°C
+2025-11-09 12:59:16,305 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 233.2°C
+2025-11-09 12:59:21,453 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 234.0°C
+2025-11-09 12:59:26,601 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 233.9°C
+2025-11-09 12:59:31,748 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 234.4°C
+2025-11-09 12:59:36,898 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 239.6°C
+2025-11-09 12:59:42,041 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:59:42,041 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:59:48,051 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:59:48,051 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:59:53,203 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:59:53,203 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 12:59:58,351 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 12:59:58,351 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 13:00:03,499 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 13:00:03,500 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 13:00:08,647 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 13:00:08,648 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 13:00:13,795 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 13:00:13,795 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 13:00:18,943 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 13:00:18,944 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 13:00:24,088 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 13:00:24,088 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 13:00:29,247 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 13:00:29,247 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 13:00:34,394 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 13:00:34,395 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 13:00:39,542 - ERROR - Hard Failure Alert: Printer in error state
+2025-11-09 13:00:39,542 - WARNING - Filament Jam Alert: Filament is jammed
+2025-11-09 13:01:51,779 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 23.3°C
+2025-11-09 13:02:02,087 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 23.4°C
+2025-11-09 13:02:07,234 - WARNING - Predictive Alert: Potential Overheating Detected! Temp: 23.1°C
+2025-11-10 12:16:44,505 - ERROR - HARD_FAILURE|2025-11-10T12:16:43.755965|error|Printer error state
+2025-11-10 12:16:44,505 - WARNING - FILAMENT_JAM|2025-11-10T12:16:43.755965|jammed|Filament blockage
+2025-11-10 12:16:51,559 - ERROR - HARD_FAILURE|2025-11-10T12:16:51.546452|error|Printer error state
+2025-11-10 12:16:51,559 - WARNING - FILAMENT_JAM|2025-11-10T12:16:51.546452|jammed|Filament blockage
+2025-11-10 12:16:58,635 - ERROR - HARD_FAILURE|2025-11-10T12:16:58.617042|error|Printer error state
+2025-11-10 12:16:58,637 - WARNING - FILAMENT_JAM|2025-11-10T12:16:58.617042|jammed|Filament blockage
+2025-11-10 12:17:05,720 - ERROR - HARD_FAILURE|2025-11-10T12:17:05.704814|error|Printer error state
+2025-11-10 12:17:05,720 - WARNING - FILAMENT_JAM|2025-11-10T12:17:05.704814|jammed|Filament blockage
+2025-11-10 12:17:12,784 - ERROR - HARD_FAILURE|2025-11-10T12:17:12.769746|error|Printer error state
+2025-11-10 12:17:12,785 - WARNING - FILAMENT_JAM|2025-11-10T12:17:12.769746|jammed|Filament blockage
+2025-11-10 12:17:20,134 - ERROR - HARD_FAILURE|2025-11-10T12:17:20.066868|error|Printer error state
+2025-11-10 12:17:20,134 - WARNING - FILAMENT_JAM|2025-11-10T12:17:20.066868|jammed|Filament blockage
+2025-11-10 12:17:27,199 - ERROR - HARD_FAILURE|2025-11-10T12:17:27.176805|error|Printer error state
+2025-11-10 12:17:27,199 - WARNING - FILAMENT_JAM|2025-11-10T12:17:27.176805|jammed|Filament blockage
+2025-11-10 12:17:34,575 - ERROR - HARD_FAILURE|2025-11-10T12:17:34.247557|error|Printer error state
+2025-11-10 12:17:34,575 - WARNING - FILAMENT_JAM|2025-11-10T12:17:34.247557|jammed|Filament blockage
+2025-11-10 12:18:38,260 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:18:38.228579|24.4|Overheating detected
+2025-11-10 12:18:45,332 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:18:45.296335|24.4|Overheating detected
+2025-11-10 12:19:13,888 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:19:13.848815|23.3|Overheating detected
+2025-11-10 12:19:20,982 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:19:20.931649|24.3|Overheating detected
+2025-11-10 12:19:28,073 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:19:28.030041|24.3|Overheating detected
+2025-11-10 12:21:07,189 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:21:07.166166|225.8|Overheating detected
+2025-11-10 12:21:14,270 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:21:14.246596|228.9|Overheating detected
+2025-11-10 12:21:21,352 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:21:21.330745|235.1|Overheating detected
+2025-11-10 12:21:28,417 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:21:28.399039|237.1|Overheating detected
+2025-11-10 12:21:35,512 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:21:35.479483|242.3|Overheating detected
+2025-11-10 12:21:42,557 - ERROR - HARD_FAILURE|2025-11-10T12:21:42.543514|error|Printer error state
+2025-11-10 12:21:42,557 - WARNING - FILAMENT_JAM|2025-11-10T12:21:42.543514|jammed|Filament blockage
+2025-11-10 12:21:49,625 - ERROR - HARD_FAILURE|2025-11-10T12:21:49.609218|error|Printer error state
+2025-11-10 12:21:49,625 - WARNING - FILAMENT_JAM|2025-11-10T12:21:49.609218|jammed|Filament blockage
+2025-11-10 12:21:56,708 - ERROR - HARD_FAILURE|2025-11-10T12:21:56.671710|error|Printer error state
+2025-11-10 12:21:56,708 - WARNING - FILAMENT_JAM|2025-11-10T12:21:56.671710|jammed|Filament blockage
+2025-11-10 12:22:03,813 - ERROR - HARD_FAILURE|2025-11-10T12:22:03.770230|error|Printer error state
+2025-11-10 12:22:03,813 - WARNING - FILAMENT_JAM|2025-11-10T12:22:03.770230|jammed|Filament blockage
+2025-11-10 12:22:10,943 - ERROR - HARD_FAILURE|2025-11-10T12:22:10.900271|error|Printer error state
+2025-11-10 12:22:10,943 - WARNING - FILAMENT_JAM|2025-11-10T12:22:10.900271|jammed|Filament blockage
+2025-11-10 12:22:18,062 - ERROR - HARD_FAILURE|2025-11-10T12:22:18.032002|error|Printer error state
+2025-11-10 12:22:18,062 - WARNING - FILAMENT_JAM|2025-11-10T12:22:18.032002|jammed|Filament blockage
+2025-11-10 12:22:25,176 - ERROR - HARD_FAILURE|2025-11-10T12:22:25.153612|error|Printer error state
+2025-11-10 12:22:25,176 - WARNING - FILAMENT_JAM|2025-11-10T12:22:25.153612|jammed|Filament blockage
+2025-11-10 12:22:32,268 - ERROR - HARD_FAILURE|2025-11-10T12:22:32.250930|error|Printer error state
+2025-11-10 12:22:32,268 - WARNING - FILAMENT_JAM|2025-11-10T12:22:32.250930|jammed|Filament blockage
+2025-11-10 12:23:43,058 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:23:42.995404|23.4|Overheating detected
+2025-11-10 12:24:04,274 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:24:04.247327|23.8|Overheating detected
+2025-11-10 12:24:25,486 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:24:25.446686|24.3|Overheating detected
+2025-11-10 12:26:11,671 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:26:11.640585|226.1|Overheating detected
+2025-11-10 12:26:18,758 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:26:18.726482|234.2|Overheating detected
+2025-11-10 12:26:25,886 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:26:25.815624|237.7|Overheating detected
+2025-11-10 12:26:33,010 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:26:32.958349|242.0|Overheating detected
+2025-11-10 12:26:40,101 - ERROR - HARD_FAILURE|2025-11-10T12:26:40.085180|error|Printer error state
+2025-11-10 12:26:40,101 - WARNING - FILAMENT_JAM|2025-11-10T12:26:40.085180|jammed|Filament blockage
+2025-11-10 12:26:47,209 - ERROR - HARD_FAILURE|2025-11-10T12:26:47.145659|error|Printer error state
+2025-11-10 12:26:47,209 - WARNING - FILAMENT_JAM|2025-11-10T12:26:47.145659|jammed|Filament blockage
+2025-11-10 12:26:54,430 - ERROR - HARD_FAILURE|2025-11-10T12:26:54.287999|error|Printer error state
+2025-11-10 12:26:54,430 - WARNING - FILAMENT_JAM|2025-11-10T12:26:54.287999|jammed|Filament blockage
+2025-11-10 12:27:01,854 - ERROR - HARD_FAILURE|2025-11-10T12:27:01.836086|error|Printer error state
+2025-11-10 12:27:01,854 - WARNING - FILAMENT_JAM|2025-11-10T12:27:01.836086|jammed|Filament blockage
+2025-11-10 12:27:08,996 - ERROR - HARD_FAILURE|2025-11-10T12:27:08.936426|error|Printer error state
+2025-11-10 12:27:08,996 - WARNING - FILAMENT_JAM|2025-11-10T12:27:08.936426|jammed|Filament blockage
+2025-11-10 12:27:16,125 - ERROR - HARD_FAILURE|2025-11-10T12:27:16.068684|error|Printer error state
+2025-11-10 12:27:16,125 - WARNING - FILAMENT_JAM|2025-11-10T12:27:16.068684|jammed|Filament blockage
+2025-11-10 12:27:23,266 - ERROR - HARD_FAILURE|2025-11-10T12:27:23.191978|error|Printer error state
+2025-11-10 12:27:23,266 - WARNING - FILAMENT_JAM|2025-11-10T12:27:23.191978|jammed|Filament blockage
+2025-11-10 12:27:30,362 - ERROR - HARD_FAILURE|2025-11-10T12:27:30.343113|error|Printer error state
+2025-11-10 12:27:30,362 - WARNING - FILAMENT_JAM|2025-11-10T12:27:30.343113|jammed|Filament blockage
+2025-11-10 12:27:37,460 - ERROR - HARD_FAILURE|2025-11-10T12:27:37.426835|error|Printer error state
+2025-11-10 12:27:37,460 - WARNING - FILAMENT_JAM|2025-11-10T12:27:37.426835|jammed|Filament blockage
+2025-11-10 12:29:02,419 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:29:02.394793|24.5|Overheating detected
+2025-11-10 12:29:37,940 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:29:37.872485|24.6|Overheating detected
+2025-11-10 12:31:10,331 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:31:10.251640|225.8|Overheating detected
+2025-11-10 12:31:17,404 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:31:17.376095|229.1|Overheating detected
+2025-11-10 12:31:24,515 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:31:24.443337|234.9|Overheating detected
+2025-11-10 12:31:31,645 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:31:31.566941|238.8|Overheating detected
+2025-11-10 12:31:38,750 - ERROR - HARD_FAILURE|2025-11-10T12:31:38.692623|error|Printer error state
+2025-11-10 12:31:38,750 - WARNING - FILAMENT_JAM|2025-11-10T12:31:38.692623|jammed|Filament blockage
+2025-11-10 12:31:45,861 - ERROR - HARD_FAILURE|2025-11-10T12:31:45.803180|error|Printer error state
+2025-11-10 12:31:45,861 - WARNING - FILAMENT_JAM|2025-11-10T12:31:45.803180|jammed|Filament blockage
+2025-11-10 12:31:52,943 - ERROR - HARD_FAILURE|2025-11-10T12:31:52.920918|error|Printer error state
+2025-11-10 12:31:52,943 - WARNING - FILAMENT_JAM|2025-11-10T12:31:52.920918|jammed|Filament blockage
+2025-11-10 12:32:00,022 - ERROR - HARD_FAILURE|2025-11-10T12:32:00.005191|error|Printer error state
+2025-11-10 12:32:00,023 - WARNING - FILAMENT_JAM|2025-11-10T12:32:00.005191|jammed|Filament blockage
+2025-11-10 12:32:07,085 - ERROR - HARD_FAILURE|2025-11-10T12:32:07.068150|error|Printer error state
+2025-11-10 12:32:07,085 - WARNING - FILAMENT_JAM|2025-11-10T12:32:07.068150|jammed|Filament blockage
+2025-11-10 12:32:14,210 - ERROR - HARD_FAILURE|2025-11-10T12:32:14.151937|error|Printer error state
+2025-11-10 12:32:14,214 - WARNING - FILAMENT_JAM|2025-11-10T12:32:14.151937|jammed|Filament blockage
+2025-11-10 12:32:21,294 - ERROR - HARD_FAILURE|2025-11-10T12:32:21.274656|error|Printer error state
+2025-11-10 12:32:21,295 - WARNING - FILAMENT_JAM|2025-11-10T12:32:21.274656|jammed|Filament blockage
+2025-11-10 12:32:28,412 - ERROR - HARD_FAILURE|2025-11-10T12:32:28.352165|error|Printer error state
+2025-11-10 12:32:28,412 - WARNING - FILAMENT_JAM|2025-11-10T12:32:28.352165|jammed|Filament blockage
+2025-11-10 12:32:35,473 - ERROR - HARD_FAILURE|2025-11-10T12:32:35.453388|error|Printer error state
+2025-11-10 12:32:35,473 - WARNING - FILAMENT_JAM|2025-11-10T12:32:35.453388|jammed|Filament blockage
+2025-11-10 12:33:53,805 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:33:53.756985|23.1|Overheating detected
+2025-11-10 12:34:22,375 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:34:22.295571|23.5|Overheating detected
+2025-11-10 12:34:29,486 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:34:29.439494|23.1|Overheating detected
+2025-11-10 12:36:09,207 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:36:09.113724|226.1|Overheating detected
+2025-11-10 12:36:16,346 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:36:16.280723|230.6|Overheating detected
+2025-11-10 12:36:23,477 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:36:23.398671|234.8|Overheating detected
+2025-11-10 12:36:30,605 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:36:30.528056|236.3|Overheating detected
+2025-11-10 12:36:37,761 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:36:37.667368|240.3|Overheating detected
+2025-11-10 12:36:44,804 - ERROR - HARD_FAILURE|2025-11-10T12:36:44.794326|error|Printer error state
+2025-11-10 12:36:44,804 - WARNING - FILAMENT_JAM|2025-11-10T12:36:44.794326|jammed|Filament blockage
+2025-11-10 12:36:51,936 - ERROR - HARD_FAILURE|2025-11-10T12:36:51.878355|error|Printer error state
+2025-11-10 12:36:51,936 - WARNING - FILAMENT_JAM|2025-11-10T12:36:51.878355|jammed|Filament blockage
+2025-11-10 12:36:59,091 - ERROR - HARD_FAILURE|2025-11-10T12:36:59.027048|error|Printer error state
+2025-11-10 12:36:59,091 - WARNING - FILAMENT_JAM|2025-11-10T12:36:59.027048|jammed|Filament blockage
+2025-11-10 12:37:06,236 - ERROR - HARD_FAILURE|2025-11-10T12:37:06.176548|error|Printer error state
+2025-11-10 12:37:06,236 - WARNING - FILAMENT_JAM|2025-11-10T12:37:06.176548|jammed|Filament blockage
+2025-11-10 12:37:13,335 - ERROR - HARD_FAILURE|2025-11-10T12:37:13.321825|error|Printer error state
+2025-11-10 12:37:13,335 - WARNING - FILAMENT_JAM|2025-11-10T12:37:13.321825|jammed|Filament blockage
+2025-11-10 12:37:20,415 - ERROR - HARD_FAILURE|2025-11-10T12:37:20.396586|error|Printer error state
+2025-11-10 12:37:20,415 - WARNING - FILAMENT_JAM|2025-11-10T12:37:20.396586|jammed|Filament blockage
+2025-11-10 12:37:27,487 - ERROR - HARD_FAILURE|2025-11-10T12:37:27.472738|error|Printer error state
+2025-11-10 12:37:27,487 - WARNING - FILAMENT_JAM|2025-11-10T12:37:27.472738|jammed|Filament blockage
+2025-11-10 12:37:34,530 - ERROR - HARD_FAILURE|2025-11-10T12:37:34.516544|error|Printer error state
+2025-11-10 12:37:34,530 - WARNING - FILAMENT_JAM|2025-11-10T12:37:34.516544|jammed|Filament blockage
+2025-11-10 12:38:45,629 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:38:45.587675|23.5|Overheating detected
+2025-11-10 12:39:07,058 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:39:06.983044|24.0|Overheating detected
+2025-11-10 12:39:28,509 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:39:28.438676|24.2|Overheating detected
+2025-11-10 12:41:08,403 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:41:08.369385|227.3|Overheating detected
+2025-11-10 12:41:15,568 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:41:15.470694|228.5|Overheating detected
+2025-11-10 12:41:22,715 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:41:22.643741|235.1|Overheating detected
+2025-11-10 12:41:29,803 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:41:29.768436|234.5|Overheating detected
+2025-11-10 12:41:36,917 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:41:36.842953|240.7|Overheating detected
+2025-11-10 12:41:44,012 - ERROR - HARD_FAILURE|2025-11-10T12:41:43.960186|error|Printer error state
+2025-11-10 12:41:44,012 - WARNING - FILAMENT_JAM|2025-11-10T12:41:43.960186|jammed|Filament blockage
+2025-11-10 12:41:51,155 - ERROR - HARD_FAILURE|2025-11-10T12:41:51.095011|error|Printer error state
+2025-11-10 12:41:51,155 - WARNING - FILAMENT_JAM|2025-11-10T12:41:51.095011|jammed|Filament blockage
+2025-11-10 12:41:58,242 - ERROR - HARD_FAILURE|2025-11-10T12:41:58.219436|error|Printer error state
+2025-11-10 12:41:58,242 - WARNING - FILAMENT_JAM|2025-11-10T12:41:58.219436|jammed|Filament blockage
+2025-11-10 12:42:05,407 - ERROR - HARD_FAILURE|2025-11-10T12:42:05.323701|error|Printer error state
+2025-11-10 12:42:05,407 - WARNING - FILAMENT_JAM|2025-11-10T12:42:05.323701|jammed|Filament blockage
+2025-11-10 12:42:12,562 - ERROR - HARD_FAILURE|2025-11-10T12:42:12.495589|error|Printer error state
+2025-11-10 12:42:12,564 - WARNING - FILAMENT_JAM|2025-11-10T12:42:12.495589|jammed|Filament blockage
+2025-11-10 12:42:19,679 - ERROR - HARD_FAILURE|2025-11-10T12:42:19.622634|error|Printer error state
+2025-11-10 12:42:19,685 - WARNING - FILAMENT_JAM|2025-11-10T12:42:19.622634|jammed|Filament blockage
+2025-11-10 12:42:26,880 - ERROR - HARD_FAILURE|2025-11-10T12:42:26.754643|error|Printer error state
+2025-11-10 12:42:26,880 - WARNING - FILAMENT_JAM|2025-11-10T12:42:26.754643|jammed|Filament blockage
+2025-11-10 12:42:33,996 - ERROR - HARD_FAILURE|2025-11-10T12:42:33.970112|error|Printer error state
+2025-11-10 12:42:33,996 - WARNING - FILAMENT_JAM|2025-11-10T12:42:33.970112|jammed|Filament blockage
+2025-11-10 12:43:59,560 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:43:59.458995|24.2|Overheating detected
+2025-11-10 12:44:13,724 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:44:13.681895|23.8|Overheating detected
+2025-11-10 12:44:27,982 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:44:27.909846|23.7|Overheating detected
+2025-11-10 12:46:00,656 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:46:00.548747|225.3|Overheating detected
+2025-11-10 12:46:07,762 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:46:07.700262|227.4|Overheating detected
+2025-11-10 12:46:14,870 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:46:14.812876|227.5|Overheating detected
+2025-11-10 12:46:22,011 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:46:21.917273|231.0|Overheating detected
+2025-11-10 12:46:29,092 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:46:29.058742|237.7|Overheating detected
+2025-11-10 12:46:36,233 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:46:36.147017|240.1|Overheating detected
+2025-11-10 12:46:43,304 - ERROR - HARD_FAILURE|2025-11-10T12:46:43.260956|error|Printer error state
+2025-11-10 12:46:43,305 - WARNING - FILAMENT_JAM|2025-11-10T12:46:43.260956|jammed|Filament blockage
+2025-11-10 12:46:50,386 - ERROR - HARD_FAILURE|2025-11-10T12:46:50.365767|error|Printer error state
+2025-11-10 12:46:50,388 - WARNING - FILAMENT_JAM|2025-11-10T12:46:50.365767|jammed|Filament blockage
+2025-11-10 12:46:57,482 - ERROR - HARD_FAILURE|2025-11-10T12:46:57.468001|error|Printer error state
+2025-11-10 12:46:57,483 - WARNING - FILAMENT_JAM|2025-11-10T12:46:57.468001|jammed|Filament blockage
+2025-11-10 12:47:04,644 - ERROR - HARD_FAILURE|2025-11-10T12:47:04.550035|error|Printer error state
+2025-11-10 12:47:04,644 - WARNING - FILAMENT_JAM|2025-11-10T12:47:04.550035|jammed|Filament blockage
+2025-11-10 12:47:11,815 - ERROR - HARD_FAILURE|2025-11-10T12:47:11.732563|error|Printer error state
+2025-11-10 12:47:11,816 - WARNING - FILAMENT_JAM|2025-11-10T12:47:11.732563|jammed|Filament blockage
+2025-11-10 12:47:18,939 - ERROR - HARD_FAILURE|2025-11-10T12:47:18.884874|error|Printer error state
+2025-11-10 12:47:18,940 - WARNING - FILAMENT_JAM|2025-11-10T12:47:18.884874|jammed|Filament blockage
+2025-11-10 12:47:26,025 - ERROR - HARD_FAILURE|2025-11-10T12:47:26.003865|error|Printer error state
+2025-11-10 12:47:26,025 - WARNING - FILAMENT_JAM|2025-11-10T12:47:26.003865|jammed|Filament blockage
+2025-11-10 12:47:33,145 - ERROR - HARD_FAILURE|2025-11-10T12:47:33.086690|error|Printer error state
+2025-11-10 12:47:33,145 - WARNING - FILAMENT_JAM|2025-11-10T12:47:33.086690|jammed|Filament blockage
+2025-11-10 12:48:51,471 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:48:51.387588|24.5|Overheating detected
+2025-11-10 12:49:26,962 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:49:26.927740|23.3|Overheating detected
+2025-11-10 12:49:34,119 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:49:34.019675|24.4|Overheating detected
+2025-11-10 12:50:59,598 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:50:59.539495|225.3|Overheating detected
+2025-11-10 12:51:06,686 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:51:06.655346|227.0|Overheating detected
+2025-11-10 12:51:13,743 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:51:13.727330|232.9|Overheating detected
+2025-11-10 12:51:20,839 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:51:20.801553|232.0|Overheating detected
+2025-11-10 12:51:27,999 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:51:27.896321|237.9|Overheating detected
+2025-11-10 12:51:35,129 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:51:35.078674|243.9|Overheating detected
+2025-11-10 12:51:42,219 - ERROR - HARD_FAILURE|2025-11-10T12:51:42.199310|error|Printer error state
+2025-11-10 12:51:42,219 - WARNING - FILAMENT_JAM|2025-11-10T12:51:42.199310|jammed|Filament blockage
+2025-11-10 12:51:49,313 - ERROR - HARD_FAILURE|2025-11-10T12:51:49.291108|error|Printer error state
+2025-11-10 12:51:49,313 - WARNING - FILAMENT_JAM|2025-11-10T12:51:49.291108|jammed|Filament blockage
+2025-11-10 12:51:56,425 - ERROR - HARD_FAILURE|2025-11-10T12:51:56.370461|error|Printer error state
+2025-11-10 12:51:56,425 - WARNING - FILAMENT_JAM|2025-11-10T12:51:56.370461|jammed|Filament blockage
+2025-11-10 12:52:03,552 - ERROR - HARD_FAILURE|2025-11-10T12:52:03.494593|error|Printer error state
+2025-11-10 12:52:03,552 - WARNING - FILAMENT_JAM|2025-11-10T12:52:03.494593|jammed|Filament blockage
+2025-11-10 12:52:10,697 - ERROR - HARD_FAILURE|2025-11-10T12:52:10.639225|error|Printer error state
+2025-11-10 12:52:10,697 - WARNING - FILAMENT_JAM|2025-11-10T12:52:10.639225|jammed|Filament blockage
+2025-11-10 12:52:17,824 - ERROR - HARD_FAILURE|2025-11-10T12:52:17.762772|error|Printer error state
+2025-11-10 12:52:17,831 - WARNING - FILAMENT_JAM|2025-11-10T12:52:17.762772|jammed|Filament blockage
+2025-11-10 12:52:24,993 - ERROR - HARD_FAILURE|2025-11-10T12:52:24.921321|error|Printer error state
+2025-11-10 12:52:24,993 - WARNING - FILAMENT_JAM|2025-11-10T12:52:24.921321|jammed|Filament blockage
+2025-11-10 12:52:32,155 - ERROR - HARD_FAILURE|2025-11-10T12:52:32.076339|error|Printer error state
+2025-11-10 12:52:32,155 - WARNING - FILAMENT_JAM|2025-11-10T12:52:32.076339|jammed|Filament blockage
+2025-11-10 12:53:43,196 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:53:43.157819|23.7|Overheating detected
+2025-11-10 12:54:11,638 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:54:11.622470|24.5|Overheating detected
+2025-11-10 12:54:18,816 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:54:18.728632|23.1|Overheating detected
+2025-11-10 12:54:33,064 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:54:32.982646|23.6|Overheating detected
+2025-11-10 12:56:05,933 - WARNING - PREDICTIVE_ALERT|2025-11-10T12:56:05.827060|227.9|Overheating detected
